@@ -1,0 +1,307 @@
+/* styles.css - approximates Tailwind classes used in your component */
+
+/* --------- Color & base variables --------- */
+:root{
+  --indigo-50: #eef2ff;
+  --indigo-100: #e0e7ff;
+  --indigo-200: #c7d2fe;
+  --indigo-500: #6366f1;
+  --indigo-600: #4f46e5;
+  --indigo-700: #4338ca;
+  --indigo-900: #312e81;
+
+  --gray-50: #fafafa;
+  --gray-100: #f3f4f6;
+  --gray-200: #e5e7eb;
+  --gray-300: #d1d5db;
+  --gray-400: #9ca3af;
+  --gray-500: #6b7280;
+  --gray-700: #374151;
+  --gray-800: #1f2937;
+
+  --red-500: #ef4444;
+  --green-500: #10b981;
+  --yellow-500: #f59e0b;
+
+  --white: #ffffff;
+  --black: #000000;
+
+  --container-max: 1200px;
+  --border-radius-xl: 1rem; /* 16px */
+  --border-radius-lg: 0.75rem; /* 12px */
+  --shadow-sm: 0 1px 2px rgba(16,24,40,0.04);
+  --shadow-md: 0 6px 18px rgba(2,6,23,0.08);
+  --shadow-lg: 0 20px 40px rgba(2,6,23,0.12);
+  --shadow-2xl: 0 30px 60px rgba(2,6,23,0.16);
+  --glass: rgba(255,255,255,0.95);
+}
+
+/* --------- Base layout / typography --------- */
+*{box-sizing:border-box}
+html,body,#root{height:100%}
+body{
+  margin:0;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  color:var(--gray-800);
+  background:linear-gradient(180deg, #0b1220 0%, #081021 100%);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+
+/* util */
+.min-h-screen{min-height:100vh}
+.font-sans{font-family:inherit}
+.relative{position:relative}
+.absolute{position:absolute}
+.inset-0{top:0;right:0;bottom:0;left:0}
+.z-0{z-index:0}
+.z-10{z-index:10}
+
+/* containers */
+.max-w-7xl{max-width:var(--container-max);margin-left:auto;margin-right:auto}
+.max-w-4xl{max-width:960px;margin-left:auto;margin-right:auto}
+.mx-auto{margin-left:auto;margin-right:auto}
+.px-4{padding-left:1rem;padding-right:1rem}
+.py-4{padding-top:1rem;padding-bottom:1rem}
+.py-6{padding-top:1.5rem;padding-bottom:1.5rem}
+.p-6{padding:1.5rem}
+.p-4{padding:1rem}
+.p-5{padding:1.25rem}
+.p-3{padding:.75rem}
+.p-2{padding:.5rem}
+.pt-4{padding-top:1rem}
+.pb-3{padding-bottom:.75rem}
+.pl-6{padding-left:1.5rem}
+.pr-6{padding-right:1.5rem}
+.w-full{width:100%}
+
+/* spacing helpers */
+.mt-1{margin-top:.25rem}
+.mt-2{margin-top:.5rem}
+.mt-3{margin-top:.75rem}
+.mt-4{margin-top:1rem}
+.mb-1{margin-bottom:.25rem}
+.mb-2{margin-bottom:.5rem}
+.mb-3{margin-bottom:.75rem}
+.mb-4{margin-bottom:1rem}
+.mb-6{margin-bottom:1.5rem}
+.my-2{margin-top:.5rem;margin-bottom:.5rem}
+
+/* text */
+.text-white{color:var(--white)}
+.text-gray-500{color:var(--gray-500)}
+.text-gray-700{color:var(--gray-700)}
+.text-gray-800{color:var(--gray-800)}
+.text-indigo-700{color:var(--indigo-700)}
+.text-indigo-600{color:var(--indigo-600)}
+.text-xs{font-size:.75rem}
+.text-sm{font-size:.875rem}
+.text-lg{font-size:1.125rem}
+.text-xl{font-size:1.25rem}
+.text-2xl{font-size:1.5rem}
+.text-3xl{font-size:1.875rem}
+.font-medium{font-weight:500}
+.font-semibold{font-weight:600}
+.font-bold{font-weight:700}
+.font-extrabold{font-weight:800}
+.opacity-90{opacity:.9}
+.italic{font-style:italic}
+.uppercase{text-transform:uppercase}
+.tracking-wider{letter-spacing:.06em}
+
+/* background / overlay helpers */
+.bg-white-95{background:var(--glass)}
+.bg-white\/95{background:var(--glass)} /* for class used in JSX */
+.bg-indigo-600{background:var(--indigo-600)}
+.bg-indigo-700{background:var(--indigo-700)}
+.bg-indigo-50{background:var(--indigo-50)}
+.bg-gray-50{background:var(--gray-50)}
+.bg-gray-100{background:var(--gray-100)}
+.bg-yellow-50{background:#fffbeb}
+
+/* borders & rounding */
+.rounded-xl{border-radius:var(--border-radius-xl)}
+.rounded-lg{border-radius:var(--border-radius-lg)}
+.rounded-t-xl{border-top-left-radius:var(--border-radius-xl);border-top-right-radius:var(--border-radius-xl)}
+.rounded-b-xl{border-bottom-left-radius:var(--border-radius-xl);border-bottom-right-radius:var(--border-radius-xl)}
+.rounded-br-none{border-bottom-right-radius:0}
+.rounded-tl-none{border-top-left-radius:0}
+.border{border:1px solid rgba(15,23,42,0.06)}
+.border-t{border-top:1px solid rgba(15,23,42,0.06)}
+.border-indigo-100{border-color:var(--indigo-100)}
+.border-yellow-400{border-color:#facc15}
+.border-gray-200{border-color:var(--gray-200)}
+
+/* shadows */
+.shadow-md{box-shadow:var(--shadow-md)}
+.shadow-lg{box-shadow:var(--shadow-lg)}
+.shadow-2xl{box-shadow:var(--shadow-2xl)}
+.shadow-inner{box-shadow:inset 0 1px 3px rgba(2,6,23,0.04)}
+
+/* flex & grid helpers */
+.flex{display:flex}
+.items-center{align-items:center}
+.justify-between{justify-content:space-between}
+.justify-start{justify-content:flex-start}
+.justify-end{justify-content:flex-end}
+.flex-1{flex:1}
+.flex-col{flex-direction:column}
+.space-x-2 > * + *{margin-left:.5rem}
+.space-x-3 > * + *{margin-left:.75rem}
+.space-y-1 > * + *{margin-top:.25rem}
+.space-y-2 > * + *{margin-top:.5rem}
+.space-y-4 > * + *{margin-top:1rem}
+.space-y-8 > * + *{margin-top:2rem}
+
+/* grid system */
+.grid{display:grid}
+.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}
+.md\:grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}
+.lg\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}
+.lg\:col-span-2{grid-column:span 2 / span 2}
+.lg\:col-span-1{grid-column:span 1 / span 1}
+
+/* responsive breakpoints (mobile first) */
+@media(min-width:768px){
+  .md\:grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr));}
+  .md\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr));}
+}
+@media(min-width:1024px){
+  .lg\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr));}
+  .lg\:col-span-2{grid-column:span 2}
+  .lg\:col-span-1{grid-column:span 1}
+  .max-w-4xl{max-width:960px}
+}
+
+/* misc utilities used by components */
+.transition{transition:all .2s ease}
+.duration-150{transition-duration:.15s}
+.duration-300{transition-duration:.3s}
+.transform{transform:translateZ(0)}
+.hover\:scale-\[1\.02\]:hover{transform:scale(1.02)}
+.cursor-not-allowed{cursor:not-allowed}
+.overflow-x-auto{overflow-x:auto}
+.overflow-y-auto{overflow-y:auto}
+.overflow-auto{overflow:auto}
+.whitespace-pre-wrap{white-space:pre-wrap}
+.text-right{text-align:right}
+.text-center{text-align:center}
+.list-disc{list-style-type:disc}
+.ml-6{margin-left:1.5rem}
+.max-w-none{max-width:none}
+.font-extrabold{font-weight:800}
+
+/* card look */
+.card{background:var(--white);padding:1rem;border-radius:var(--border-radius-lg);box-shadow:var(--shadow-md);border:1px solid rgba(0,0,0,0.03)}
+
+/* --------- Specific component classes (used by JSX classes) --------- */
+
+/* header */
+header.relative{background:linear-gradient(90deg,var(--indigo-900), rgba(0,0,0,0.05));padding:.8rem 0}
+header .max-w-7xl h1{margin:0;color:var(--white);font-size:1.6rem}
+
+/* Tab navigation container */
+.tabs{display:flex;gap:.5rem;border-bottom:1px solid rgba(99,102,241,0.08);padding:.5rem;background:var(--glass);border-radius:var(--border-radius-xl);box-shadow:var(--shadow-2xl)}
+
+/* Tab button styling mapped from classes used */
+.tabs button{
+  background:transparent;border:0;padding:.6rem 1.2rem;border-radius:12px;display:flex;align-items:center;gap:.5rem;font-weight:600;color:var(--indigo-700);cursor:pointer;
+}
+.tabs button:hover{background:var(--indigo-50)}
+.tabs button.bg-indigo-600, .tabs button.active{background:var(--indigo-600);color:var(--white);box-shadow:var(--shadow-lg)}
+.tabs button svg{width:18px;height:18px}
+
+/* KPI card mapping */
+.p-5.rounded-xl{
+  padding:1.25rem;border-radius:var(--border-radius-xl);box-shadow:var(--shadow-lg);color:var(--white);
+}
+.p-5.rounded-xl h2{margin:0;font-size:1.5rem}
+.p-5.rounded-xl p{margin:0;opacity:.9}
+
+/* FunctionCard */
+.bg-white\/95.p-6.rounded-xl{
+  background:var(--glass);
+  border-radius:var(--border-radius-xl);
+  box-shadow:var(--shadow-2xl);
+  border:1px solid var(--indigo-100);
+  padding:1.5rem;
+  display:flex;
+  flex-direction:column;
+  height:100%;
+}
+.bg-white\/95.p-6.rounded-xl > .mt-6{margin-top:1.5rem}
+
+/* Buttons general */
+button{
+  border:0;
+  padding:.6rem 1rem;
+  border-radius:12px;
+  font-weight:700;
+  cursor:pointer;
+}
+button.bg-indigo-600, .btn-indigo{
+  background:var(--indigo-600);
+  color:var(--white);
+}
+button.bg-indigo-600:hover, .btn-indigo:hover{background:var(--indigo-700)}
+button.bg-gray-300{background:var(--gray-300);color:var(--gray-600)}
+button:disabled{opacity:.9;cursor:not-allowed}
+
+/* form inputs */
+input[type="text"], input[type="number"], select{
+  width:100%;
+  padding:.55rem .75rem;
+  border:1px solid var(--gray-300);
+  border-radius:12px;
+  outline:none;
+  box-shadow:var(--shadow-sm);
+  font-size:.95rem;
+}
+input:focus, select:focus{box-shadow:0 0 0 4px rgba(79,70,229,0.08);border-color:var(--indigo-600)}
+
+/* table */
+table{width:100%;border-collapse:collapse;font-size:.95rem}
+table thead th{padding:.5rem .75rem;text-align:left;font-size:.72rem}
+table tbody td{padding:.55rem .75rem;border-top:1px solid rgba(99,102,241,0.05)}
+tr.hover\:bg-indigo-50:hover{background:var(--indigo-50)}
+
+/* markdown list area */
+.prose{line-height:1.55}
+.prose h4{margin:0 0 .5rem 0;color:var(--indigo-700);font-size:1.1rem}
+
+/* small badges / result boxes */
+.result-box{padding:.75rem;border-radius:10px;font-weight:700;text-align:center}
+
+/* Agentic email box */
+.bg-yellow-50{background:#fffbeb}
+.border-yellow-400{border:1px solid #facc15}
+.text-yellow-800{color:#92400e}
+.text-green-600{color:#16a34a}
+.bg-green-100{background:#dcfce7}
+.text-red-600{color:#dc2626}
+.bg-red-100{background:#fee2e2}
+
+/* chat area */
+.custom-scrollbar{
+  scrollbar-width:thin;
+  scrollbar-color: rgba(79,70,229,0.5) rgba(15,23,42,0.06);
+}
+.custom-scrollbar::-webkit-scrollbar{height:8px;width:10px}
+.custom-scrollbar::-webkit-scrollbar-thumb{background:rgba(79,70,229,0.5);border-radius:8px}
+.custom-scrollbar::-webkit-scrollbar-track{background:transparent}
+
+/* chat bubbles */
+.bg-indigo-500{background:var(--indigo-600);color:var(--white)}
+.bg-gray-100{background:var(--gray-100);color:var(--gray-800)}
+.rounded-xl{border-radius:var(--border-radius-xl)}
+
+/* small helpers used inline */
+.max-h-96{max-height:24rem;overflow:auto}
+.whitespace-pre-wrap{white-space:pre-wrap}
+
+/* small responsive tweaks */
+@media (max-width:768px){
+  .px-4{padding-left:.75rem;padding-right:.75rem}
+  header .max-w-7xl h1{font-size:1.25rem}
+  .tabs{flex-direction:column;gap:.25rem}
+}
