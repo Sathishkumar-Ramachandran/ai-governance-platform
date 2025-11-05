@@ -1,0 +1,11 @@
+district,service,open_requests,avg_sla_hours,risk_score,impact_score,sentiment_alert,equity_weight,duplicate_prob
+Pune,Health,120,6,0.7,0.8,0.5,0.6,0.1
+Mumbai,Infrastructure,80,4,0.5,0.6,0.4,0.5,0.05
+Nagpur,Disaster,30,3,0.9,0.7,0.6,0.8,0.2
+Nashik,Water Supply,50,5,0.4,0.5,0.3,0.4,0.05
+Thane,Sanitation,95,8,0.8,0.9,0.7,0.6,0.1
+Aurangabad,Public Health,60,4,0.6,0.7,0.4,0.5,0.08
+Kolhapur,Road Maintenance,40,7,0.5,0.6,0.5,0.4,0.12
+Solapur,Disaster,25,5,0.8,0.7,0.6,0.7,0.1
+Amravati,Electricity,70,6,0.6,0.7,0.5,0.5,0.1
+Satara,Health,55,5,0.5,0.6,0.3,0.4,0.07
